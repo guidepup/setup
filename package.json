@@ -33,7 +33,7 @@
     "lint": "eslint . --ext .ts",
     "lint:fix": "node --run lint -- --fix",
     "start:setup": "node ./bin/guidepup setup",
-    "prepublish": "node --run build",
+    "prepack": "node --run build",
     "verify": "node --run clean && node --run lint && node --run build && node --run start:setup -- --ci --macos-record",
     "verify:ignore-tcc-db": "node --run clean && node --run lint && node --run build && node --run start:setup -- --ci --macos-record --macos-ignore-tcc-db"
   },
