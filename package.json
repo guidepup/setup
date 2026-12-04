@@ -1,12 +1,7 @@
 {
   "name": "@guidepup/setup",
-  "version": "0.29.3",
+  "version": "0.30.0",
   "description": "CLI for configuring environments and install screen reader assets for Guidepup.",
-  "main": "lib/index.js",
-  "typings": "lib/index.d.ts",
-  "bin": {
-    "guidepup": "bin/guidepup"
-  },
   "author": "Craig Morten <craig.morten@hotmail.co.uk>",
   "license": "MIT",
   "repository": {
@@ -25,17 +20,24 @@
     "nvda",
     "orca"
   ],
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "bin": {
+    "guidepup": "bin/guidepup"
+  },
   "scripts": {
-    "build": "yarn clean && yarn compile",
-    "ci": "yarn clean && yarn lint && yarn build && yarn start:setup --ci --macos-record",
-    "ci:ignore-tcc-db": "yarn clean && yarn lint && yarn build && yarn start:setup --ci --macos-record --macos-ignore-tcc-db",
+    "build": "node --run clean && node --run compile",
     "clean": "rimraf lib",
     "compile": "tsc",
     "dev": "ts-node ./src/index.ts",
     "lint": "eslint . --ext .ts",
-    "lint:fix": "yarn lint --fix",
+    "lint:fix": "node --run lint -- --fix",
     "start:setup": "node ./bin/guidepup setup",
-    "prepublish": "yarn build"
+    "verify": "node --run clean && node --run lint && node --run build && node --run start:setup -- --ci --macos-record",
+    "verify:ignore-tcc-db": "node --run clean && node --run lint && node --run build && node --run start:setup -- --ci --macos-record --macos-ignore-tcc-db"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
@@ -56,5 +58,8 @@
     "semver": "^7.5.4",
     "undici": "^8.7.0",
     "unzipper": "^0.12.5"
+  },
+  "allowScripts": {
+    "ffmpeg-static": true
   }
 }

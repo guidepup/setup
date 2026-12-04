@@ -24,10 +24,10 @@ We use `eslint` and `prettier` for linting. You can check and correct the code s
 
 ```console
 # Check linting
-yarn lint
+node --run lint
 
 # Fix linting
-yarn lint:fix
+node --run lint:fix
 ```
 
 ## Opening a PR

@@ -32,8 +32,10 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: yarn install --frozen-lockfile
-      - run: yarn ci
+          package-manager-cache: false
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
+      - run: node --run verify
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -51,8 +53,10 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: yarn install --frozen-lockfile
-      - run: yarn ci:ignore-tcc-db
+          package-manager-cache: false
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
+      - run: node --run verify:ignore-tcc-db
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -70,12 +74,14 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: yarn install --frozen-lockfile
+          package-manager-cache: false
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
       - name: Setup should fail
         run: |
           set +e
 
-          yarn ci
+          node --run verify
           exit_code=$?
 
           if [ "$exit_code" -eq 0 ]; then
@@ -108,8 +114,10 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: yarn install --frozen-lockfile
-      - run: yarn build
+          package-manager-cache: false
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
+      - run: node --run build
       - shell: bash
         run: |
           tmpdir=$(mktemp -d)
@@ -204,8 +212,10 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: yarn install --frozen-lockfile
-      - run: yarn build
+          package-manager-cache: false
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
+      - run: node --run build
       - shell: bash
         run: |
           tmpdir=$(mktemp -d)
