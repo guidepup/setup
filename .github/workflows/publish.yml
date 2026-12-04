@@ -19,5 +19,5 @@ jobs:
           package-manager-cache: false
       - run: npm install --global npm@12
       - run: npm ci --include=optional
-      - run: node --run prepublish
+      - run: node --run build
       - run: npm publish --access public
