@@ -56,5 +56,8 @@
     "semver": "^7.5.4",
     "undici": "^8.7.0",
     "unzipper": "^0.12.5"
+  },
+  "allowScripts": {
+    "ffmpeg-static": true
   }
 }

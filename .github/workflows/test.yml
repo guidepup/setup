@@ -32,7 +32,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: npm ci
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
       - run: node --run verify
       - uses: actions/upload-artifact@v7
         if: always()
@@ -51,7 +52,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: npm ci
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
       - run: node --run verify:ignore-tcc-db
       - uses: actions/upload-artifact@v7
         if: always()
@@ -70,7 +72,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: npm ci
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
       - name: Setup should fail
         run: |
           set +e
@@ -108,7 +111,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: npm ci
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
       - run: node --run build
       - shell: bash
         run: |
@@ -204,7 +208,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: npm ci
+      - run: npm install --global npm@12
+      - run: npm ci --include=optional
       - run: node --run build
       - shell: bash
         run: |
