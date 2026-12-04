@@ -26,16 +26,16 @@
     "orca"
   ],
   "scripts": {
-    "build": "yarn clean && yarn compile",
-    "ci": "yarn clean && yarn lint && yarn build && yarn start:setup --ci --macos-record",
-    "ci:ignore-tcc-db": "yarn clean && yarn lint && yarn build && yarn start:setup --ci --macos-record --macos-ignore-tcc-db",
+    "build": "node --run clean && node --run compile",
     "clean": "rimraf lib",
     "compile": "tsc",
     "dev": "ts-node ./src/index.ts",
     "lint": "eslint . --ext .ts",
-    "lint:fix": "yarn lint --fix",
+    "lint:fix": "node --run lint -- --fix",
     "start:setup": "node ./bin/guidepup setup",
-    "prepublish": "yarn build"
+    "prepublish": "node --run build",
+    "verify": "node --run clean && node --run lint && node --run build && node --run start:setup -- --ci --macos-record",
+    "verify:ignore-tcc-db": "node --run clean && node --run lint && node --run build && node --run start:setup -- --ci --macos-record --macos-ignore-tcc-db"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",

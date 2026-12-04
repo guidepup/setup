@@ -17,5 +17,6 @@ jobs:
         with:
           node-version-file: .nvmrc
           package-manager-cache: false
-      - run: yarn install --frozen-lockfile
+      - run: npm ci
+      - run: node --run prepublish
       - run: npm publish --access public

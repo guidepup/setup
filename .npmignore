@@ -3,5 +3,5 @@
 !lib/**
 !LICENSE
 !package.json
+!package-lock.json
 !README.md
-!yarn.lock
