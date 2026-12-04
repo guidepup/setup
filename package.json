@@ -1,12 +1,7 @@
 {
   "name": "@guidepup/setup",
-  "version": "0.29.4",
+  "version": "0.30.0",
   "description": "CLI for configuring environments and install screen reader assets for Guidepup.",
-  "main": "lib/index.js",
-  "typings": "lib/index.d.ts",
-  "bin": {
-    "guidepup": "bin/guidepup"
-  },
   "author": "Craig Morten <craig.morten@hotmail.co.uk>",
   "license": "MIT",
   "repository": {
@@ -25,6 +20,14 @@
     "nvda",
     "orca"
   ],
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "bin": {
+    "guidepup": "bin/guidepup"
+  },
   "scripts": {
     "build": "node --run clean && node --run compile",
     "clean": "rimraf lib",
