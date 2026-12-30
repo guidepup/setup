@@ -1,5 +1,8 @@
+import { execFile } from "node:child_process";
 import { createReadStream } from "node:fs";
 import { readdir } from "node:fs/promises";
+import { platform } from "node:os";
+import { promisify } from "node:util";
 import unzipper from "unzipper";
 import {
   ERR_INSTALL_EMPTY_EXTRACTED_ASSET,
@@ -9,6 +12,8 @@ import { handleInfoWithPath } from "../../logging";
 import type { Asset } from "./types";
 import { deleteAsset } from "./delete-asset";
 
+const execFileAsync = promisify(execFile);
+
 export async function extractZip(
   asset: Asset,
   source: string,
@@ -17,9 +22,14 @@ export async function extractZip(
   let files: string[];
 
   try {
-    await createReadStream(source)
-      .pipe(unzipper.Extract({ path: destination }))
-      .promise();
+    if (platform() === "darwin") {
+      // unzipper drops file permissions, so an extracted app couldn't run.
+      await execFileAsync("/usr/bin/ditto", ["-x", "-k", source, destination]);
+    } else {
+      await createReadStream(source)
+        .pipe(unzipper.Extract({ path: destination }))
+        .promise();
+    }
 
     files = await readdir(destination);
   } catch (cause) {
