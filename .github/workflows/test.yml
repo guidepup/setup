@@ -167,32 +167,46 @@ jobs:
                 "defaultDownload": true,
                 "assets": [
                   {
-                    "version": "0.0.1-VoiceOver4",
-                    "platformVersion": "23",
-                    "repository": "guidepup/voiceover",
-                    "asset": "guidepup-voiceover-preferences-macos-14.dmg",
-                    "sha256": "fd88500b740bb3389ec295465d35a5351d49a57fe120983aed3c761cfb349c6a"
-                  },
-                  {
-                    "version": "0.0.1-VoiceOver4",
+                    "version": "0.2.1-VoiceOver4",
                     "platformVersion": "24",
                     "repository": "guidepup/voiceover",
                     "asset": "guidepup-voiceover-preferences-macos-15.dmg",
-                    "sha256": "ef5a533e38f37aff44682b125b07855b4cd0eb24d04416d48df5097386580799"
+                    "sha256": "0e6db4be0291b07daade5c366e846f5660ccf323ffda98b47c86a7662778798a"
                   },
                   {
-                    "version": "0.0.1-VoiceOver4",
+                    "version": "0.2.1-VoiceOver4",
+                    "platformVersion": "24",
+                    "repository": "guidepup/voiceover",
+                    "asset": "guidepup-speech-macos.zip",
+                    "sha256": "43b633d0d1453ba9032502025266492c3f78cce70a306d906497b1776d0fea0e"
+                  },
+                  {
+                    "version": "0.2.1-VoiceOver4",
                     "platformVersion": "25",
                     "repository": "guidepup/voiceover",
                     "asset": "guidepup-voiceover-preferences-macos-26.dmg",
-                    "sha256": "c46e353d4f2d4a717d3362211de638ee55fcb58dbec9cf9abd0170c35d41b225"
+                    "sha256": "180699603d780a01e5967c0c7c20858cd4c0fff4eda9ff833d8852d961ca721e"
                   },
                   {
-                    "version": "0.1.0-VoiceOver4",
+                    "version": "0.2.1-VoiceOver4",
+                    "platformVersion": "25",
+                    "repository": "guidepup/voiceover",
+                    "asset": "guidepup-speech-macos.zip",
+                    "sha256": "43b633d0d1453ba9032502025266492c3f78cce70a306d906497b1776d0fea0e"
+                  },
+                  {
+                    "version": "0.2.1-VoiceOver4",
                     "platformVersion": "27",
                     "repository": "guidepup/voiceover",
                     "asset": "guidepup-voiceover-preferences-xcode-27.dmg",
-                    "sha256": "3ea13925dc75bf42df0ffe981814efc2a6d822b13321e2d5b0cb77593d15cee2"
+                    "sha256": "a29640db292c970d78c380546d50485bbf6979cd0acafbe2225799140a1b2e37"
+                  },
+                  {
+                    "version": "0.2.1-VoiceOver4",
+                    "platformVersion": "27",
+                    "repository": "guidepup/voiceover",
+                    "asset": "guidepup-speech-macos.zip",
+                    "sha256": "43b633d0d1453ba9032502025266492c3f78cce70a306d906497b1776d0fea0e"
                   }
                 ]
               }
@@ -265,32 +279,46 @@ jobs:
                 "defaultDownload": true,
                 "assets": [
                   {
-                    "version": "0.0.1-VoiceOver4",
-                    "platformVersion": "23",
-                    "repository": "guidepup/voiceover",
-                    "asset": "guidepup-voiceover-preferences-macos-14.dmg",
-                    "sha256": "fd88500b740bb3389ec295465d35a5351d49a57fe120983aed3c761cfb349c6a"
-                  },
-                  {
-                    "version": "0.0.1-VoiceOver4",
+                    "version": "0.2.1-VoiceOver4",
                     "platformVersion": "24",
                     "repository": "guidepup/voiceover",
                     "asset": "guidepup-voiceover-preferences-macos-15.dmg",
-                    "sha256": "ef5a533e38f37aff44682b125b07855b4cd0eb24d04416d48df5097386580799"
+                    "sha256": "0e6db4be0291b07daade5c366e846f5660ccf323ffda98b47c86a7662778798a"
                   },
                   {
-                    "version": "0.0.1-VoiceOver4",
+                    "version": "0.2.1-VoiceOver4",
+                    "platformVersion": "24",
+                    "repository": "guidepup/voiceover",
+                    "asset": "guidepup-speech-macos.zip",
+                    "sha256": "43b633d0d1453ba9032502025266492c3f78cce70a306d906497b1776d0fea0e"
+                  },
+                  {
+                    "version": "0.2.1-VoiceOver4",
                     "platformVersion": "25",
                     "repository": "guidepup/voiceover",
                     "asset": "guidepup-voiceover-preferences-macos-26.dmg",
-                    "sha256": "c46e353d4f2d4a717d3362211de638ee55fcb58dbec9cf9abd0170c35d41b225"
+                    "sha256": "180699603d780a01e5967c0c7c20858cd4c0fff4eda9ff833d8852d961ca721e"
                   },
                   {
-                    "version": "0.1.0-VoiceOver4",
+                    "version": "0.2.1-VoiceOver4",
+                    "platformVersion": "25",
+                    "repository": "guidepup/voiceover",
+                    "asset": "guidepup-speech-macos.zip",
+                    "sha256": "43b633d0d1453ba9032502025266492c3f78cce70a306d906497b1776d0fea0e"
+                  },
+                  {
+                    "version": "0.2.1-VoiceOver4",
                     "platformVersion": "27",
                     "repository": "guidepup/voiceover",
                     "asset": "guidepup-voiceover-preferences-xcode-27.dmg",
-                    "sha256": "3ea13925dc75bf42df0ffe981814efc2a6d822b13321e2d5b0cb77593d15cee2"
+                    "sha256": "a29640db292c970d78c380546d50485bbf6979cd0acafbe2225799140a1b2e37"
+                  },
+                  {
+                    "version": "0.2.1-VoiceOver4",
+                    "platformVersion": "27",
+                    "repository": "guidepup/voiceover",
+                    "asset": "guidepup-speech-macos.zip",
+                    "sha256": "43b633d0d1453ba9032502025266492c3f78cce70a306d906497b1776d0fea0e"
                   }
                 ]
               }
